@@ -1,0 +1,8 @@
+<form method="POST">{% csrf_token %}
+	First_name: <input type="text" name="firstname">
+	last_name:<input type="text" name="lastname">
+	Username: <input type="text" name="username" required autofocus>
+	Password: <input type="password" name="password" required>
+	email: <input type="email" id="email" name="email" required>
+<input type="submit" value="submit">
+</form>
